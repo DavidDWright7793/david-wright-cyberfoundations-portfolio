@@ -15,7 +15,7 @@
 - [source/week11-source-manifest.json](source/week11-source-manifest.json) — which Week 11 source this was built from
 
 ## Final QA
-- [x] Week 11 Case File (Lab 3) is complete
+- [x] Week 11 Case File (Lab 6) is complete
 - [x] Your name is on the report
 - [x] Report sections present
 - [x] At least two evidence-linked findings
