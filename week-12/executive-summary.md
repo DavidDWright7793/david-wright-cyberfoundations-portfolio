@@ -8,7 +8,7 @@
 - Full technical detail: [technical-incident-report.md](technical-incident-report.md)
 
 ## What happened?
-On September 21, 2026, five unsuccessful attempts were made to sign in to Casey Rivera's account from a device that was not registered with the organization. Each attempt failed because an incorrect password was entered, but a sixth sign-in attempt was successful. All six attempts occurred within three minutes, raising questions about whether the activity was legitimate or unauthorized. After the successful sign-in attemot, Casey's account was added to the Privileged-Operators group.
+On September 21, 2026, five unsuccessful attempts were made to sign in to Casey Rivera's account from a device that was not registered with the organization. Each attempt failed because an incorrect password was entered, but a sixth sign-in attempt was successful. All six attempts occurred within three minutes, raising questions about whether the activity was legitimate or unauthorized. After the successful sign-in attempt, Casey's account was added to the Privileged-Operators group.
 
 ## Why does it matter?
 If an unauthorized individual gained access to Casey Rivera's account, they could potentially view or share confidential information and make unauthorized changes to important records. These changes could disrupt normal operations, delay work, and affect other employees who rely on the information. However, the available evidence does not establish that any information was accessed or altered without authorization or that any services were disrupted.
