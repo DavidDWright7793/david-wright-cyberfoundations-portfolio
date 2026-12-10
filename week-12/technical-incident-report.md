@@ -24,7 +24,7 @@ Evidence IDs (EV-…) and event IDs (S…, A…, C…) refer to records in my We
 2026-09-21T14:01:30Z - S007 -  Failed authentication attempt involving Casey Rivera's Cloud Identity account from an unregistered device. Failure reason: incorrect password.
 2026-09-21T14:02:00Z - S008 - Failed authentication attempt involving Casey Rivera's Cloud Identity account from an unregistered device. Failure reason: incorrect password.
 2026-09-21T14:03:00Z - S009 - Successful authentication involving Casey Rivera's Cloud Identity account from the same unregistered device.
-2026-09-21T14:04:00Z - A002 - Addition of Casey Rover's Cloud Identity account to the Privileged-Operators (GC-PRIV) security group.
+2026-09-21T14:04:00Z - A002 - Addition of Casey Rivera's Cloud Identity account to the Privileged-Operators (GC-PRIV) security group.
 
 ## 5. Findings
 ### Finding 1 (RF1) — confidence: likely
